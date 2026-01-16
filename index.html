@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyPass - Premium Air Travel</title>
+    <link rel="stylesheet" href="CSS/styleindex.css">
+
+    <link rel="stylesheet" href="./fontawesome-free-7.1.0-web/css/all.min.css" crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+
+        <h2 class="header"><i class="fa-solid fa-plane"></i> Sky<span class="pass">Pass</span></h2>
+        <nav>
+            <!-- التنقل بين الصفحات -->
+            <ul>
+                <li><a class="href" href="index.html">Home</a></li>
+                <li><a class="href" href="search_flights.html">Search</a></li>
+                <li><a class="href" href="about.html">About</a></li>
+                <li><a class="href" href="contact.html">Contact</a></li>
+                <li><a class="href" href="register.html">Register</a></li>
+                <li><a class="href" href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- الواجهه الرئيسية -->
+    <main>
+        <section>
+            <h1>Welcome to SkyPass</h1>
+            <div class="photo">
+
+                <ul> <!--  الترويج للخدمات --> <!--شركة الطيران الدرجة الاولى  وجهات عالميه  -->
+                    <li><img src="imgs/landn_sharet3.jpg" alt="SkyPass shaar" title="France-Paris" width="150px"
+                            height="180px"></li>
+                    <li><img src="imgs/londn_wgha2.jpg" alt="Business Class" title="Britain-London" width="150px"
+                            height="180px"></li>
+                    <li><img src="imgs/khalifa_wgha2.jpg" alt="Global Destinations" title="Emirates-Dubai"
+                            width="150px" height="180px"></li>
+                    <li><img src="imgs/landn_sharet2.jpg" alt="Global Destinations" title="Britain" width="150px"
+                            height="180px"></li>
+                    <li><img src="imgs/msr_wgha.jpg" alt="Global Destinations" title="Egypt" width="150px"
+                            height="180px"></li>
+                    <li><img src="imgs/maka_wgha.jpg" alt="Global Destinations" title="Saudi Arabia-Makkah"
+                            width="150px" height="180px"></li>
+                    <li><img src="imgs/ordn_wgha.jpg" alt="Global Destinations" title="Jordan" width="150px"
+                            height="180px"></li>
+                </ul>
+
+            </div>
+            <br>
+
+            <div class="text">
+                <h2>Our Premium Services</h2>
+                <p>SkyPass offers world-class air travel experiences with the highest standards of safety and comfort.
+                </p>
+            </div>
+            <!-- grid layout -->
+            <div class="imgs">
+                <div class="card">
+                    <img src="imgs/taerah2.jpg" alt="Business Class" width="110px" height="130px">
+
+                    <h4>Business Class</h4>
+                    <p>Experience luxury with our premium Business class services.</p>
+                    <button class="btn" onclick="loadModal('businessModal')"> Learn More </button>
+                </div>
+
+                <div class="card">
+                    <img src="imgs/taaerh_sharet2.jpg" alt="first class" width="110px" height="130px">
+
+                    <h4>First Class</h4>
+                    <p>The ultimate luxury Experience in air travel.</p>
+                    <button class="btn" onclick="loadModal('firstClassModal')">Learn More</button>
+                </div>
+                <div class="card">
+                    <img class="test" src="imgs/taaerah1.jpg" alt="Global Routes" width="110px" height="130px">
+                    <h4>Global Routes</h4>
+                    <p>Fly to over 100 destinations worldwide.</p>
+                    <button class="btn" onclick="showNotification('Loading destinations...', 'info')">View
+                        Routes</button>
+                </div>
+            </div>
+
+            <!-- table -->
+            <h3 class="table">Flight Schedule</h3>
+            <table border>
+                <thead>
+                    <tr>
+                        <th>Flight No</th>
+                        <th>Route</th>
+                        <th>Departure</th>
+                        <th>Arrival</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>SP101</td>
+                        <td>New York (JFK) >>> London (LHR) </td>
+                        <td>08:00 AM</td>
+                        <td>08:00 PM</td>
+                        <td><span class="status-on-time">On Time</span></td>
+                    </tr>
+                    <tr>
+                        <td>SP202</td>
+                        <td>Tokyo (NRT) >>> Sydney (SYD) </td>
+                        <td>10:30 AM</td>
+                        <td>10:30 PM</td>
+                        <td><span class="status-delayed">Delayed</span></td>
+                    </tr>
+                    <tr>
+                        <td>SP303</td>
+                        <td>Dubai (DXB) >>> Paris (CDG) </td>
+                        <td>02:00 PM</td>
+                        <td>06:00 PM</td>
+                        <td><span class="status-on-time">On Time</span></td>
+                    </tr>
+                    <tr>
+                        <td>SP101</td>
+                        <td>Saudia Arabia (KSA) >>> Moroco (MCO) </td>
+                        <td>04:00 AM</td>
+                        <td>11:00 AM</td>
+                        <td><span class="status-delayed">Delayed</span></td>
+                    </tr>
+                    <tr>
+                        <td>SP101</td>
+                        <td>London (LHR) >>> Yemen (Yem) </td>
+                        <td>09:00 AM</td>
+                        <td>07:00 PM</td>
+                        <td><span class="status-on-time">On Time</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- flixbox Example -->
+
+            <h3 class="card11">Why Choose SkyPass ?</h3>
+            <div class="card1">
+
+                <h5>Safety First</h5>
+                <p class="ppp">Industry-leading safety standards and protocols.</p>
+
+
+                <h5>Maximum Comfort</h5>
+                <p class="ppp">Spacious seating and premium amenities.</p>
+
+
+                <h5>Global Network</h5>
+                <p class="ppp">Access to 100+ destinations worldwide.</p>
+
+            </div>
+
+        </section>
+        <!-- sidebar -->
+        <aside>
+            <h3 class="aside">Latest News</h3>
+            <ul>
+                <li>
+                    <h6><a href="#" onclick="loadModal('news1')">New Routes Added</a></h6>
+                    <small>Des 15, 2025</small>
+                </li>
+                <li>
+                    <h6><a href="#" onclick="loadModal('news2')">Special winter offers</a></h6>
+                    <small>Des 10, 2025</small>
+                </li>
+                <li>
+                    <h6><a href="#" onclick="showNotification('Loading award details...', 'info')">Award Winning
+                            Service</a></h6>
+                    <small>Des 5, 2025</small>
+                </li>
+            </ul>
+            <h3 class="quick">Quick Stats</h3>
+            <div class="pstrong">
+                <p> <strong>Daily Flights:</strong> 150+</p>
+                <p> <strong>Happy Customers:</strong> 1M+</p>
+                <p> <strong>Destinations:</strong> 100+</p>
+                <p> <strong>Awards:</strong> 25+</p>
+            </div>
+            <button class="btn3" onclick="showNotification('Stats refreshed successfully!', 'success')">Refresh
+                Stats</button>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="onicons">
+            <h4>SkyPass Airlines</h4>
+            <p>Your gateway to premium air travel experiences worldwide.</p>
+        </div>
+        <div class="icones">
+            <i class="fa-brands fa-whatsapp icon-minimal" title="Whatsapp" id="whatsapp"></i>
+            <i class="fa-brands fa-telegram icon-minimal" title="Telegram" id="telegram"></i>
+            <i class="fa-brands fa-facebook icon-minimal" title="Facebook" id="facebook"></i>
+            <i class="fa-brands fa-linkedin icon-minimal" title="Linkedin" id="linkedin"></i>
+            <i class="fa-brands fa-instagram icon-minimal" title="Instagram" id="instagram"></i>
+        </div>
+
+        <div class="undericons">
+            <h4>Contact Info</h4>
+            <p>SkyPass Tower, Aviation City</p>
+            <p> +1 (800) SKY-PASS</p>
+            <p>info@skypass.com</p>
+        </div>
+
+        <div class="last">
+            <p>&copy; 2026 SkyPass Airlines. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./fontawesome-free-7.1.0-web/js/all.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Us - SkyPass</title>
+    <link rel="stylesheet" href="../CSS/styleAbout.css">
+</head>
+
+<body>
+    <header>
+
+        <h2 class="header">Sky<span class="pass">Pass</span></h2>
+        <nav>
+            <!-- التنقل بين الصفحات -->
+            <ul>
+                <li><a class="href" href="index.html">Home</a></li>
+                <li><a class="href" href="search_flights.html">Search</a></li>
+                <!-- <li><a class="href" href="register.html">Register</a></li> -->
+                <li><a class="href" href="about.html">About</a></li>
+                <li><a class="href" href="contact.html">Contact</a></li>
+                <li><a class="href" href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- الواجهه الرئيسية -->
+    <main>
+        <section>
+            <h1>About SkyPass</h1>
+            <!-- Company History -->
+            <div class="row-mb-5">
+                <div class="text1">
+                    <h3>Our Story</h3>
+                    <p>Founded in 2005, SkyPass has grown from a regional airline to a global leader in premium air
+                        travel. <br>
+                        With our commitment to excellence and innovation, we've revolutionized the flying experience.
+                    </p></div>
+                    <div class="cardd">
+                        
+                    </div>
+                    <button class="btnvr" onclick="loadModal('historyModal')">
+                        View Full History
+                    </button>
+            </div>
+
+            <!-- Mission & Vision -->
+            <div class="row-mb-5">
+                
+                        <div class="text2">
+                            <h4>Our Mission</h4>
+                            <p>To provide exceptional air travel experiences that connect people and
+                                cultures while
+                                maintaining the <br> highest standards of safety, comfort, and service.</p>
+                        </div>
+            
+               
+                        <div class="text3">
+                            <h4>Our Vision</h4>
+                            <p>To be the world's most trusted and preferred airline, setting new
+                                standards in  sustainable and innovative<br> air travel.</p>
+                        </div>
+                  
+            </div>
+            <!-- Team Section -->
+            <h3 class="h3">Our Leadership Team</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <img src="../imgs/johan.jpg" alt="CEO" width="100px">
+                    <div class="p-3">
+                        <h5>Johan Smith</h5>
+                        <p class="text-muted">Chief Executive Officer</p>
+                        <button class="btn" onclick="loadModal('ceoModal')">
+                            View Profile
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../imgs/sarah.jpg" alt="COO" width="110px" height="135px">
+                    <div class="p-3">
+                        <h5>Sarah Johnson</h5>
+                        <p class="text-muted">Chief Operations Officer</p>
+                        <button class="btn" onclick="loadModal('cooModal')">
+                            View Profile
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../imgs/michael.jpg" alt="CTO" width="110px" height="135px">
+                    <div class="p-3">
+                        <h5>Michael Chen</h5>
+                        <p class="text-muted">Chief Operations Officer</p>
+                        <button class="btn" onclick="loadModal('ctoModal')">
+                            View Profile
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Awards -->
+            <h3 class="awards">Awards & Recognition</h3>
+            <table border>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Awards</th>
+                        <th>Category</th>
+                        <th>Organization</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025</td>
+                        <td>Best Airline</td>
+                        <td>Customer Service</td>
+                        <td>Global Travel Awards</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>excellence award</td>
+                        <td>Safety standards</td>
+                        <td>Aviation Safety Council</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>Innovation Prize</td>
+                        <td>Technology</td>
+                        <td>Airline Technology Forum</td>
+                    </tr>
+                </tbody>
+            </table>
+            <!-- Values -->
+            <h3 class="awards">Our Core Values</h3>
+            <div class="flix-contaier">
+                <div class="flix-item">
+                    <h5>Safety First</h5>
+                    <p>Highest safety standards in every aspect of our operations.</p>
+                </div>
+                <div class="flix-item">
+                    <h5>Customer Focus</h5>
+                    <p>Putting our Passengers at the center of everything we do.</p>
+                </div>
+                <div class="flix-item">
+                    <h5>Sustainability</h5>
+                    <p>Committed to environmental responsibility and sustainable practices.</p>
+                </div>
+                <div class="flix-item">
+                    <h5>Innovation</h5>
+                    <p>Continuously improving and adopting new Technologies.</p>
+                </div>
+            </div>
+        </section>
+        <!-- aside -->
+        <aside>
+            <h3 id="awards">Company Stats</h3>
+            <div class="stats">
+                <p></i><strong>Fleet Size:</strong> 150+ aircraft</p>
+                <p></i><strong>Employees:</strong> 10,000+</p>
+                <p><strong>Destinations:</strong> 100+ countries</p>
+                <p><strong>Awards:</strong> 50+</p>
+                <p><strong>Passengers/year:</strong> 15M+</p>
+            </div>
+
+            <button class="btnvrh" onclick="showNotification('Loading annual report...', 'info')">
+             Download Annual Report
+            </button>
+
+            <h3 class="awards">Upcoming Events</h3>
+            <ul class="list-unstyled">
+                <li class="mb-2">
+                    <strong>Jan 15,2026</strong><br>
+                    Annual Shareholders Meeting
+                </li>
+                <li class="mb-2">
+                    <strong>Mar 22,2026</strong><br>
+                    New Route Launch Event
+                </li>
+                <li class="mb-2">
+                    <strong>Jun 10,2026</strong><br>
+                    Sustainability Conference
+                </li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="onicons">
+            <h4>SkyPass Airlines</h4>
+            <p>Your gateway to premium air travel experiences worldwide.</p>
+        </div>
+        <div class="icone">
+
+        </div>
+
+        <div class="undericons">
+            <h4>Contact Info</h4>
+            <p>SkyPass Tower, Aviation City</p>
+            <p> +1 (800) SKY-PASS</p>
+            <p>info@skypass.com</p>
+        </div>
+
+        <div class="last">
+            <p>&copy; 2026 SkyPass Airlines. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

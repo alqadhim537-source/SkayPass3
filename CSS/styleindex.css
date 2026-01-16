@@ -1,0 +1,478 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #020617;
+    background-image: radial-gradient(circle at top right, #1e293b, #020617);
+    font-family: sans-serif;
+    color: #f8fafc;
+    /* display: flex;
+    justify-content: center; */
+
+}
+
+header {
+    width: 100%;
+    height: 8vh;
+    background: #1e293b;
+    position: fixed;
+    top:0px;
+    z-index: 9999;
+}
+
+h1 {
+    color: #0f172a;
+}
+
+.header {
+    text-align: left;
+    color: rgb(255, 254, 254);
+    margin: 10px;
+    padding-top: 5px 5px;
+    position: fixed;
+    font-size: 26px;
+    z-index: 1000;
+}
+
+.pass {
+    color: #38bdf8;
+    font-size: 26px;
+}
+
+nav ul {
+    text-align: right;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 15px;
+    padding-top: 5px;
+    text-decoration: none;
+}
+
+a {
+    color: rgb(255, 253, 253);
+    text-align: right;
+    font-weight: bold;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(27, 90, 173);
+}
+
+/* main */
+main section {
+    background: #020617;
+    background-image: radial-gradient(circle at top right, #1e293b, #020617);
+}
+
+section h1 {
+    font-size: 40px;
+    padding-top: 100px;
+    color: #38bdf8;
+}
+
+.header .svg-inline--fa{
+    color: #fbbf24;
+    font-size: 35px;
+}
+.header .svg-inline--fa:hover{
+    transform: translateX(6px) ;
+
+}
+
+.photo ul li {
+    display: inline-block;
+    padding-top: 50px;
+    margin: 0px;
+
+}
+
+.photo img {
+    margin-left: 20px;
+    border-radius: 30px;
+    transition: transform 0.3s;
+}
+
+.photo img:hover {
+    transform: translateY(-5px);
+}
+
+.text h2 {
+    color: #38bdf8;
+}
+
+.text {
+    padding-top: 40px;
+    border-radius: 30px;
+    color: white;
+}
+
+
+.imgs {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    background: #1e293b;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h4 {
+    margin: 15px 0 10px 0;
+    color: #d0a632;
+}
+
+.card p {
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.card .btn {
+    background-color: #fbbf24;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+}
+
+.card .btn:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.table {
+    color: #38bdf8;
+    padding: 20px;
+    text-align: center;
+    border: #111827 solid 1px;
+    border-radius: 5px;
+    background-color: #1e293b;
+    width: 220px;
+    margin-left: 530px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.table:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 0 20px rgba(3, 84, 197, 0.4);
+}
+
+table {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    background: transparent;
+    margin-left: 200px;
+    border: none;
+}
+
+thead tr {
+    background-color: #1e293b;
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+}
+
+tbody tr {
+    background-color: #1e293b;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+tbody tr:hover {
+    transform: scale(1.02);
+    background-color: #334155;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+td {
+    padding: 15px;
+    font-size: 15px;
+    border: none;
+}
+
+td:first-child {
+    border-radius: 8px 0 0 8px;
+    font-weight: bold;
+    color: #fbbf24;
+}
+
+td:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+span {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+tr td:last-child span {
+    display: inline-block;
+    min-width: 80px;
+    text-align: center;
+}
+
+.status-on-time {
+    background-color: #064e3b;
+    color: #4ade80;
+}
+
+.status-delayed {
+    background-color: #7f1d1d;
+    color: #f87171;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.card11 {
+    text-align: center;
+    color: #38bdf8;
+    margin-top: 50px;
+    margin-left: 350px;
+
+    padding: 20px;
+    padding-left: 40px;
+    border-radius: 10px;
+    font-size: 2rem;
+    width: 500px;
+    background: #0f172a;
+
+}
+
+h3 .card11::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #fbbf24;
+    margin: 10px auto;
+    border-radius: 2px;
+}
+
+.ppp {
+    color: white;
+    border: 1px solid #fbbf24;
+    border-radius: 20px;
+    padding-top: 10px;
+    padding-left: 5px;
+}
+
+.card1 {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.card1 h5 {
+    background: #1e293b;
+    color: #fbbf24;
+    padding: 20px 20px 5px;
+    margin: 0;
+    border-radius: 15px 15px 0 0;
+    min-width: 280px;
+    text-align: center;
+    font-size: 1.2rem;
+    border-top: 2px solid #38bdf8;
+}
+
+.carde1 p {
+    background: #1e293b;
+    color: #94a3b8;
+    padding: 0 20px 20px;
+    margin: 0 0 20px 0;
+    border-radius: 0 0 15px 15px;
+    min-width: 280px;
+    text-align: center;
+    line-height: 1.6;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.card1 p:hover,
+.card1 h5:hover+p {
+    transform: translateY(-10px);
+}
+
+/* aside */
+aside {
+    background: #111827;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    margin-top: 20px;
+}
+
+h3.aside,
+h3.quick {
+    color: #38bdf8;
+    border-bottom: 2px solid #334155;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside li {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+aside li:hover {
+    background: rgba(56, 189, 248, 0.1);
+}
+
+aside h6 a {
+    color: #f8fafc;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+aside small {
+    color: #64748b;
+    display: block;
+    margin-top: 5px;
+}
+
+.pstrong p {
+    background: #1e293b;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.pstrong strong {
+    color: #fbbf24;
+}
+
+.btn3 {
+    background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn3:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+}
+
+/* footer */
+footer {
+    background: #020617;
+    padding: 60px 20px 20px;
+    margin-top: 80px;
+    border-top: 1px solid #1e293b;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+}
+
+.onicons h4,
+.undericons h4 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+footer p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.last {
+    grid-column: 1 /-1;
+    text-align: center;
+    border-top: 1px solid rgba(148, 163, 184, 0.1);
+    padding-top: 30px;
+    margin-top: 20px;
+}
+
+
+
+.icones .svg-inline--fa {
+    font-size: 40px;
+    border-radius: 15px;
+ 
+}
+.icones #whatsapp{
+    background: #4ade80;  
+
+}
+.icones #telegram{
+    background: white;
+    color: #38bdf8;
+}
+.icones #facebook{
+    background: #2563eb;
+}
+.icones #linkedin{
+   background: #16165c;
+}
+.icones #instagram{
+    background: #9c1475;
+}

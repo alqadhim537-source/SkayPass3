@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Search Flights - SkyPass </title>
+        <link rel="stylesheet" href="CSS/styleSearch.css">
+        <link rel="stylesheet" href="./fontawesome-free-7.1.0-web/css/all.min.css" crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+  </head>
+ <body>
+        <header>
+      
+       <h2 class="header"> <i class="fa-solid fa-plane"></i>Sky<span class="pass">Pass</span></h2>
+        <nav>
+                <!-- التنقل بين الصفحات -->
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search_flights.html">Search</a></li>
+                <!-- <li><a href="register.html">Register</a></li> -->
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav> 
+     </header>
+     <!-- main -->
+     <main>
+        <section>
+            <h1>Search Flights</h1>
+                 <!-- البحث عن الرحلات -->
+                     <div>
+                        <form action="#">
+                            <div class="row">
+                                <div class="col">
+                                    <div class="form">
+                                        <label class="form-label">From</label>
+                                        <select class="form-control" id="fromCity">
+                                            <option value="">Select City</option>
+                                            <option value="JFK">New York (JFK)</option>
+                                            <option value="LHR">London (LHR)</option>
+                                            <option value="DXB">Dubai (DXB)</option>
+                                            <option value="NRT">Tokyo (NRT)</option>
+                                            <option value="KSA">Saudia Arabia (KSA)</option>
+                                            <option value="YEM">Yemen (Yem)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="form">
+                                        <label class="form-label">To</label>
+                                        <select class="form-control" id="fromCity">
+                                            <option value="">Select City</option>
+                                            <option value="KSA">Saudia Arabia (KSA)</option>
+                                            <option value="CDG">Paris (CDG)</option>
+                                            <option value="SYD">Sydney (SYD)</option>
+                                            <option value="DXB">Dubai (DXB)</option>
+                                            <option value="JFK">New York (JFK)</option>
+                                            <option value="NRT">Tokyo (NRT)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col">
+                                    <div class="form">
+                                        <label class="form-label">Departure Date</label>
+                                        <input type="date" class="form-control" id="DepartureDate">
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="form">
+                                        <label class="form-label">Return Date</label>
+                                        <input type="date" class="form-control" id="returnDate">
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form">
+                                <label class="form-label">Passengers</label>
+                                <div class="d-flex">
+                                    <div>
+                                        <label>Adults</label>
+                                        <input type="number" class="form-control" value="1" min="1">
+                                    </div>
+                                    <div>
+                                        <label>Children</label>
+                                        <input type="number" class="form-control" value="0" min="0">
+                                    </div>
+                                    <div>
+                                        <label >Infants</label>
+                                        <input type="number" class="form-control" value="0" min="0">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form">
+                                <label class="form-label">Class</label>
+                                <select class="form-control">
+                                    <option>Economy</option>
+                                    <option>Premium Economy</option>
+                                    <option>Business</option>
+                                    <option>First Class</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn" onclick="searchFlights()"><i class="fa-solid fa-paper-plane"></i> Search Flights</button>
+
+                        </form>
+                     </div>
+                     <!-- seach results -->
+                      <div id="result" class="seach-result" >
+                        <h3 class="mtd">Available Flights</h3>
+                      </div>
+                      <!-- table with flight information -->
+                       <div class="seached">
+                        <h3 class="pop">Popular Routes</h3>
+                        <table border class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Route</th>
+                                    <th>Duration</th>
+                                    <th>Price From</th>
+                                    <th>Availability</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>New York  >>>  London</td>
+                                    <td>7h 30m</td>
+                                    <td>$499</td>
+                                    <td><span class="badg">Available</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Dubai  >>>  Singapore</td>
+                                    <td>7h 00m</td>
+                                    <td>$450</td>
+                                    <td><span class="badg">Available</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Paris  >>>  Sydney</td>
+                                    <td>9h 30m</td>
+                                    <td>$650</td>
+                                    <td><span class="badg">Limited</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                       </div>
+                       
+                       <!-- grid layout for popular destinations -->
+                        <h3 class="mt">Popular Destinations</h3>
+                        <div class="grid">
+                            <div class="img1">
+                               <div id="cray"> <img src="imgs/london32.jpg" alt="London" width="180px" height="110px"></div>
+                                <div class="p-3">
+                                    <h4>London, UK</h4>
+                                    <p>From $499 round trip</p>
+                                    <button class="butn" onclick="showNotification('Searching flights to London...', 'info')">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="img1">
+                                <div id="cray"><img src="imgs/pares_wgha.jpg" alt="Paris"  width="180px" height="110px"></div>
+                                <div class="p-3">
+                                    <h4>Paris, Japan</h4>
+                                    <p>From $899 round trip</p>
+                                    <button class="butn" onclick="showNotification('Searching flights to Paris...', 'info')">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="img1">
+                                <div id="cray"><img src="imgs/khalifa_wgha2.jpg" alt="Dubai"  width="180px" height="110px"></div>
+                                <div class="p-3">
+                                    <h4>Dubai, Australia</h4>
+                                    <p>From $799 round trip</p>
+                                    <button class="butn " onclick="showNotification('Searching flights to Dubai...', 'info')">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+        </section>
+        <!-- aside -->
+        <aside>
+            <h3>Filter Results</h3>
+            <div class="form1">
+                <label class="form-label">Price Range</label>
+                <input type="range" class="form-range" min="100" max="2000" value="500">
+                <div class="d-flex">
+                    <span>$100</span>
+                    <span class="sp">$2000</span>
+                </div>
+            </div>
+            <div class="form1">
+                <label class="form-label">Airlines</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="skyPass" checked>
+                    <label class="form-check-label" for="skyPass">SkyPass Airlines</label>
+                
+                    <input class="form-check-input" type="checkbox" id="partner">
+                    <label class="form-check-label" for="partner">Partner Airlines</label>
+                </div>
+            </div>
+            <button class="btnbtn" onclick="applyFilters()">Apply Filters</button>
+            
+            <h3 class="mt">Special Offers</h3>
+            <div class="alert">
+                <h6>20% off</h6>
+                <p>Book 60 days in advance</p>
+                <button class="btn8" onclick="loadModal('offerModal')">View Details</button>
+            </div>
+        </aside>
+     </main>
+
+
+     <footer>
+        <div class="onicons">
+            <h4>SkyPass Airlines</h4>
+            <p>Your gateway to premium air travel experiences worldwide.</p>
+        </div> 
+        <div class="icones">
+            <i class="fa-brands fa-whatsapp icon-minimal" title="Whatsapp" id="whatsapp"></i>
+            <i class="fa-brands fa-telegram icon-minimal" title="Telegram"  id="telegram"></i>
+            <i class="fa-brands fa-facebook icon-minimal" title="Facebook" id="facebook"></i>
+            <i class="fa-brands fa-linkedin icon-minimal" title="Linkedin" id="linkedin"></i>
+            <i class="fa-brands fa-instagram icon-minimal" title="Instagram" id="instagram"></i>
+        </div>
+
+        <div class="undericons">
+            <h4>Contact Info</h4>
+            <p>SkyPass Tower, Aviation City</p>
+            <p> +1 (800) SKY-PASS</p>
+            <p>info@skypass.com</p>
+        </div>
+
+        <div class="last">
+            <p>&copy; 2026 SkyPass Airlines. All rights reserved.</p>
+        </div>
+     </footer>
+      <script src="./fontawesome-free-7.1.0-web/js/all.min.js"></script>
+ </body>
+</html>
